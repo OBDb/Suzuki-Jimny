@@ -30,15 +30,15 @@
   ]},
 { "hdr": "263", "rax": "663", "fcm1": true, "dbg": true, "cmd": {"21": "08"}, "freq": 1, "filter": { "from": 2018 },
   "signals": [
-    {"id": "JIMNY_EPS_CENTER",      "path": "Movement",   "fmt": {            "len": 16, "max": 32767,   "min": -32768,                           "add": -32768,  "unit": "scalar"            }, "name": "Stored steering center offset code"},
-    {"id": "JIMNY_EPS_V",           "path": "Electrical", "fmt": {"bix": 56,  "len": 8,  "max": 30,                      "mul": 2,   "div": 17,                   "unit": "volts"             }, "name": "Power steering supply voltage"},
-    {"id": "JIMNY_EPS_SENSOR_V",    "path": "Electrical", "fmt": {"bix": 64,  "len": 8,  "max": 6.2,                     "mul": 31,  "div": 1275,                 "unit": "volts"             }, "name": "Steering torque sensor supply voltage"},
-    {"id": "JIMNY_EPS_TQ_MAIN",     "path": "Movement",   "fmt": {"bix": 72,  "len": 8,  "max": 19.431,  "min": -19.584, "mul": 153, "div": 1000, "add": -19.584, "unit": "newtonMeters"      }, "name": "Main steering sensor torque estimate"},
-    {"id": "JIMNY_EPS_TQ_SUB",      "path": "Movement",   "fmt": {"bix": 80,  "len": 8,  "max": 19.431,  "min": -19.584, "mul": 153, "div": 1000, "add": -19.584, "unit": "newtonMeters"      }, "name": "Secondary steering sensor torque estimate"},
-    {"id": "JIMNY_EPS_ASSIST_TQ",   "path": "Movement",   "fmt": {"bix": 88,  "len": 8,  "max": 7.77875, "min": -7.84,   "mul": 49,  "div": 800,  "add": -7.84,   "unit": "newtonMeters"      }, "name": "Steering assist control torque estimate"},
-    {"id": "JIMNY_EPS_MOTOR_I_TGT", "path": "Electrical", "fmt": {"bix": 96,  "len": 8,  "max": 51,                                  "div": 5,                    "unit": "amps"              }, "name": "Steering motor target current"},
-    {"id": "JIMNY_EPS_MOTOR_I",     "path": "Electrical", "fmt": {"bix": 104, "len": 8,  "max": 51,                                  "div": 5,                    "unit": "amps"              }, "name": "Steering motor measured current"},
-    {"id": "JIMNY_EPS_VSS",         "path": "Movement",   "fmt": {"bix": 112, "len": 8,  "max": 255,                                                              "unit": "kilometersPerHour" }, "name": "Vehicle speed, power steering",             "suggestedMetric": "speed"}
+    {"id": "JIMNY_EPS_CENTER",      "path": "Movement",   "fmt": {            "len": 16, "max": 32767,  "min": -32768,                           "add": -32768,  "unit": "scalar"            }, "name": "Stored steering center offset code"},
+    {"id": "JIMNY_EPS_V",           "path": "Electrical", "fmt": {"bix": 56,  "len": 8,  "max": 30,                     "mul": 2,   "div": 17,                   "unit": "volts"             }, "name": "Power steering supply voltage"},
+    {"id": "JIMNY_EPS_SENSOR_V",    "path": "Electrical", "fmt": {"bix": 64,  "len": 8,  "max": 6.2,                    "mul": 31,  "div": 1275,                 "unit": "volts"             }, "name": "Steering torque sensor supply voltage"},
+    {"id": "JIMNY_EPS_TQ_MAIN",     "path": "Movement",   "fmt": {"bix": 72,  "len": 8,  "max": 19.431, "min": -19.584, "mul": 153, "div": 1000, "add": -19.584, "unit": "newtonMeters"      }, "name": "Main steering sensor torque estimate"},
+    {"id": "JIMNY_EPS_TQ_SUB",      "path": "Movement",   "fmt": {"bix": 80,  "len": 8,  "max": 19.431, "min": -19.584, "mul": 153, "div": 1000, "add": -19.584, "unit": "newtonMeters"      }, "name": "Secondary steering sensor torque estimate"},
+    {"id": "JIMNY_EPS_ASSIST_TQ",   "path": "Movement",   "fmt": {"bix": 88,  "len": 8,  "max": 7.7788, "min": -7.84,   "mul": 49,  "div": 800,  "add": -7.84,   "unit": "newtonMeters"      }, "name": "Steering assist control torque estimate"},
+    {"id": "JIMNY_EPS_MOTOR_I_TGT", "path": "Electrical", "fmt": {"bix": 96,  "len": 8,  "max": 51,                                 "div": 5,                    "unit": "amps"              }, "name": "Steering motor target current"},
+    {"id": "JIMNY_EPS_MOTOR_I",     "path": "Electrical", "fmt": {"bix": 104, "len": 8,  "max": 51,                                 "div": 5,                    "unit": "amps"              }, "name": "Steering motor measured current"},
+    {"id": "JIMNY_EPS_VSS",         "path": "Movement",   "fmt": {"bix": 112, "len": 8,  "max": 255,                                                             "unit": "kilometersPerHour" }, "name": "Vehicle speed, power steering",             "suggestedMetric": "speed"}
   ]},
 { "hdr": "271", "rax": "671", "fcm1": true, "dbg": true, "cmd": {"21": "08"}, "freq": 5, "filter": { "from": 2018 },
   "signals": [
@@ -79,9 +79,9 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "00"}, "freq": 1, "filter": { "from": 2018 },
   "signals": [
-    {"id": "JIMNY_ECM_TOTAL_FT", "path": "Fuel", "fmt": {"bix": 168, "len": 8,  "max": 99.21875, "min": -100, "mul": 25,  "div": 32,   "add": -100, "unit": "percent"      }, "name": "Total fuel trim"},
-    {"id": "JIMNY_ECM_INJ_TIME", "path": "Fuel", "fmt": {"bix": 184, "len": 16, "max": 65.535,                            "div": 1000,              "unit": "milliseconds" }, "name": "Injection duration"},
-    {"id": "JIMNY_ECM_FLI",      "path": "Fuel", "fmt": {"bix": 792, "len": 8,  "max": 100,                   "mul": 100, "div": 255,               "unit": "percent"      }, "name": "Fuel tank level",    "suggestedMetric": "fuelTankLevel"}
+    {"id": "JIMNY_ECM_TOTAL_FT", "path": "Fuel", "fmt": {"bix": 168, "len": 8,  "max": 99.2188, "min": -100, "mul": 25,  "div": 32,   "add": -100, "unit": "percent"      }, "name": "Total fuel trim"},
+    {"id": "JIMNY_ECM_INJ_TIME", "path": "Fuel", "fmt": {"bix": 184, "len": 16, "max": 65.535,                           "div": 1000,              "unit": "milliseconds" }, "name": "Injection duration"},
+    {"id": "JIMNY_ECM_FLI",      "path": "Fuel", "fmt": {"bix": 792, "len": 8,  "max": 100,                  "mul": 100, "div": 255,               "unit": "percent"      }, "name": "Fuel tank level",    "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "01"}, "freq": 1,
   "signals": [
